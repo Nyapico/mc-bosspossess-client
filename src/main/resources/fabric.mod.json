@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "bosspossess",
+	"version": "${version}",
+	"name": "BossPossess Client",
+	"description": "BossPossess のスキル操作とクールダウンを表示するクライアント専用 MOD。",
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"net.domcraft.bosspossess.BossPossessClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.17",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

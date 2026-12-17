@@ -1,0 +1,20 @@
+{
+  "key.categories.bosspossess": "BossPossess",
+  "key.bosspossess.skill_1": "スキル 1",
+  "key.bosspossess.skill_2": "スキル 2",
+  "key.bosspossess.skill_3": "スキル 3",
+  "key.bosspossess.skill_4": "スキル 4",
+  "key.bosspossess.skill_5": "スキル 5",
+  "key.bosspossess.skill_6": "スキル 6",
+  "key.bosspossess.skill_7": "スキル 7",
+  "key.bosspossess.skill_8": "スキル 8",
+  "key.bosspossess.skill_9": "スキル 9",
+  "hud.bosspossess.skill": "[%s] %s",
+  "hud.bosspossess.ready": "使用可",
+  "hud.bosspossess.cooldown": "%ss",
+  "key.bosspossess.wheel": "技のホイール（長押し）",
+  "hud.bosspossess.selected": "選択中: %s",
+  "hud.bosspossess.hint": "[%s] 長押しでホイール ／ 右クリックで発動",
+  "gui.bosspossess.wheel": "技を選ぶ",
+  "gui.bosspossess.pick_group": "分類の方へマウスを振る"
+}

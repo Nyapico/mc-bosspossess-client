@@ -1,0 +1,20 @@
+{
+  "key.categories.bosspossess": "BossPossess",
+  "key.bosspossess.skill_1": "Skill 1",
+  "key.bosspossess.skill_2": "Skill 2",
+  "key.bosspossess.skill_3": "Skill 3",
+  "key.bosspossess.skill_4": "Skill 4",
+  "key.bosspossess.skill_5": "Skill 5",
+  "key.bosspossess.skill_6": "Skill 6",
+  "key.bosspossess.skill_7": "Skill 7",
+  "key.bosspossess.skill_8": "Skill 8",
+  "key.bosspossess.skill_9": "Skill 9",
+  "hud.bosspossess.skill": "[%s] %s",
+  "hud.bosspossess.ready": "Ready",
+  "hud.bosspossess.cooldown": "%ss",
+  "key.bosspossess.wheel": "Skill wheel (hold)",
+  "hud.bosspossess.selected": "Selected: %s",
+  "hud.bosspossess.hint": "Hold [%s] for wheel / right-click to cast",
+  "gui.bosspossess.wheel": "Choose a skill",
+  "gui.bosspossess.pick_group": "Flick toward a group"
+}
